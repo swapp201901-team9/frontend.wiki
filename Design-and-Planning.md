@@ -2,12 +2,14 @@
 
 Here is E-R (Entity Relationship) diagram for model design.
 
+![a](https://user-images.githubusercontent.com/44845920/59018202-479a5980-8880-11e9-9415-8d6c303282f3.png)
 <image>
 
 Rectangle stands for entity set, oval stands for relationship set, and numbers next to line means mapping cardinality constraints (min…max). Entity attributes are listed inside entity rectangle.
 
 This is a relation schema diagram based on E-R diagram. This is also the structure of Django models the service is going to use. It also contains the core methods of each model.
 
+![a](https://user-images.githubusercontent.com/44845920/59018209-4a954a00-8880-11e9-83b8-1da7057946d6.png)
 <image>
 
 Rectangle stands for relation schema. Schema attributes and methods for Django models are listed inside the rectangle. Arrow represents foreign key constraints.
@@ -15,6 +17,7 @@ Rectangle stands for relation schema. Schema attributes and methods for Django m
 
 # VIEW
 
+![a](https://user-images.githubusercontent.com/44845920/59018217-4e28d100-8880-11e9-8918-ff008d8afe0a.png)
 <image>
 
 1. MAIN (`/`)
@@ -46,6 +49,7 @@ the group. Other users can join the group.
 
 # CONTROLLER
 
+![a](https://user-images.githubusercontent.com/44845920/59018223-5123c180-8880-11e9-9df1-d87f51a9c80e.png)
 <image>
 
 The left-headed arrow represents the control logic of a GET method. It fetches the queried information from models to views. The right-headed arrow represents a POST/PUT method and updates or creates the corresponding model according to the incoming data. Besides the models we defined we made use of sessions. To simplify, the control logic related to sessions was mostly
@@ -59,6 +63,7 @@ omitted.
 **Frontend Components**
 Below is frontend components, subcomponent, and services. It contains attributes and the methods of each component.
 
+![a](https://user-images.githubusercontent.com/44845920/59018224-52ed8500-8880-11e9-9ad4-fdf95614bd6e.png)
 <image>
 
 **Frontend Algorithms**
@@ -122,7 +127,11 @@ components
 - get_community_by_user_id(userid: number): Call backend api, and return the group corresponding to the user id.
 
 # FRONTEND RELATIONS
- <image>
+ ![a](https://user-images.githubusercontent.com/44845920/59018229-56810c00-8880-11e9-8d24-fbdab6eda668.png)
+<image>
 
 
 # RESTFUL API
+
+![a](https://user-images.githubusercontent.com/44845920/59018233-58e36600-8880-11e9-8f65-fd50fd443028.png)
+<image>
