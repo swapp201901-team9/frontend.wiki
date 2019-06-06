@@ -103,7 +103,7 @@ components
 1. palette
 - onSelect: Change the selected color
 
-services
+**services**
 1. user_service
 - login(username: string, password: string): Call Backend login api, and return the result
 - join(username: string, email: string, name: string, password: string, password_check: string): Call Backend join api, and return the result
@@ -121,5 +121,8 @@ services
 - get_community_by_id(groupid: number): Call backend api, and return the group corresponding to the group id.
 - get_community_by_user_id(userid: number): Call backend api, and return the group corresponding to the user id.
 
+# FRONTEND RELATIONS
  <image>
 
+
+# RESTFUL API
