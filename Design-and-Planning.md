@@ -27,24 +27,23 @@ Rectangle stands for relation schema. Schema attributes and methods for Django m
 - If user signed in, ‘MY GROUP’ will be activated and shows groups list that user registered.
 
 2. LOGIN(`/login`)
--Sign in
--Get USERNAME (or E-MAIL) and PASSWORD as user inputs.
--Join button: user can join this website as long as user is not member.
+- Sign in
+- Get USERNAME (or E-MAIL) and PASSWORD as user inputs.
+- Join button: user can join this website as long as user is not member.
 
 3. JOIN(`/join`)
--Sign up a new user
--Get USERNAME, E-MAIL, PASSWORD, PASSWORD CHECK as user inputs
--Simplified user input.
+- Sign up a new user
+- Get USERNAME, E-MAIL, PASSWORD, PASSWORD CHECK as user inputs
+- Simplified user input.
 
 4. MYPAGE(`/mypage`)
--User can modify his/her information
--Register group that user belonged: If user register at first in the group, that user can be owner of
-the group. Other users can join the group.
+- User can modify his/her information
+- Register group that user belonged: If user register at first in the group, that user can be owner of the group. Other users can join the group.
 
 5. GROUP DETAIL(`/groupdetail/:groupid`)
--Show list of 과잠 which group members designed.
--Sort photos by newly added and most liked.
--Like button: user cannot press the same like button more than once.
+- Show list of 과잠 which group members designed.
+- Sort photos by newly added and most liked.
+- Like button: user cannot press the same like button more than once.
 
 
 # CONTROLLER
