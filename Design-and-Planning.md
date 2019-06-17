@@ -9,7 +9,7 @@ Rectangle stands for entity set, oval stands for relationship set, and numbers n
 
 This is a relation schema diagram based on E-R diagram. This is also the structure of Django models the service is going to use. It also contains the core methods of each model.
 
-![a](https://user-images.githubusercontent.com/44845920/59018209-4a954a00-8880-11e9-83b8-1da7057946d6.png)
+https://user-images.githubusercontent.com/37105158/59603543-a4c9c100-9144-11e9-9965-488d645134f1.png
 <image>
 
 Rectangle stands for relation schema. Schema attributes and methods for Django models are listed inside the rectangle. Arrow represents foreign key constraints.
