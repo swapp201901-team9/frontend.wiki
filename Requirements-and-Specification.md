@@ -199,5 +199,3 @@ Story 14 -|Group Page
 
 ![](https://user-images.githubusercontent.com/44845920/55948479-9a460380-5c8b-11e9-9350-cd69ff26a073.jpg)
 	
-## Main Page
-![](/Users/seri/Desktop/스크린샷 2019-06-17 오후 3.12.52.png)
