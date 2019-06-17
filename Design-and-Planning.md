@@ -66,8 +66,8 @@ Below is frontend components which contain attributes and the methods of each co
 **Frontend Algorithms**
 
 1. MainPage
-- <NavBar>: contains links to other pages
-- <DesignPage>: contains design tools, canvases and my group list
+- <NavBar>: contain links to other pages
+- <DesignPage>: contain design tools, canvases and my group list
 
 2. NavBar
 - <Logout>: link for logout
@@ -77,18 +77,58 @@ Below is frontend components which contain attributes and the methods of each co
 - <Join>: link to the join page
 
 3. LoginPage
-- <SignIn>: contains sign-in 
+- <SignIn>: contain sign-in form
 - <SignUp>: link to the join page
 
 4. SignIn
-- LOGIN: button for submit username and password => if username and password are correct, redirect to the main page(logged in state)
+- onSubmit: submit username and password => if username and password are correct, call backend signin api and redirect to the main page(logged in state)
 
 5. SignUpPage
-- SUBMIT: button for submit username, password and password check => if username is not exist already and password and password check is same, redirect to the main page(logged in state)
+- onClickSubmit: submit username, password and password check => if username is not exist already and password and password check is same, call backend signup api and redirect to the main page(logged in state)
 
 6. ProfilePage
-- username: text
-- <NavBar>: 
+- <ChangePWPage>: contain changing password form
+- <EscapePage>: contain withdraw form
+
+7. ChangePWPage
+- onChangeSubmit: submit current password, new password and new password check => if the current password is correct and the new password and the new password check is same, call backend changing password api and redirect to the main page with changed password(logged in state)
+
+8. EscapePage
+- onChangeSubmit: call backend withdraw api and redirect to the main page(logged-out state)
+
+9. GroupPage
+- <CreateGroup>: contain creating new group form
+- <SearchingGroup>: contain searching group form
+- <MyGroupList>: contain my group list
+
+10. CreateGroup
+- onSubmit: submit grouptype and groupname => if groupname is not exist already, call backend creating group api and redirect to the new group detail page
+
+11. SearchingGroup
+- <GroupList>: contain filtered group list by a searchword
+- onSubmit: filter groups with a searchword and call backend searching api
+
+12. GroupList
+- onClickGroup: call backend redirecting to the group detail page api and redirect to the group detail page
+- onClickWithdrawGroup: call backend withdrawing from group api
+- onClickJoinGroup: call backend joining group api and redirect to the group detail page
+
+13. MyGroupList
+- <MyGroup>: contain my group data form
+- withdrawGroupCheck: after checking whether the user really wants to withdraw, call backend withdrawing group api and redirect to the group page
+
+14. MyGroup
+- onClickGroup: call backend redirecting to the group detail page api and redirect to the group detail page
+- onClickWithdrawGroup: call backend withdrawing from group api
+- onClickJoinGroup: call backend joining group api and redirect to the group detail page
+
+15. GroupAdminPage
+- <ChangeGroupInfo>: contain changing group information form
+- <GroupDesignList>: contain list of designs which are belonging to the group
+- <GroupUserList>: contain list of users which are belonging to the group  
+- deleteDesignCheck: after checking whether the admin really wants to delete the design, call backend deleting design api
+- deleteUserCheck: after checking whether the admin really wants to delete the user, call backend deleting user api
+
 
 # FRONTEND RELATIONS
 ![Frontend_Component_Relationship](https://user-images.githubusercontent.com/37105158/59603595-c2972600-9144-11e9-983d-6feb7673cb21.png)
