@@ -57,7 +57,8 @@ omitted.
 
 ## FRONTEND DESIGN
 
-**Frontend Components**\n
+**Frontend Components**
+
 Below is frontend components, subcomponent, and services. It contains attributes and the methods of each component.
 
 ![Frontend_Component](https://user-images.githubusercontent.com/37105158/59603566-b4490a00-9144-11e9-8296-d1810b34bcc7.png)
