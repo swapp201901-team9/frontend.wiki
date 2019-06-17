@@ -60,8 +60,7 @@ omitted.
 **Frontend Components**
 Below is frontend components, subcomponent, and services. It contains attributes and the methods of each component.
 
-![a](https://user-images.githubusercontent.com/44845920/59018224-52ed8500-8880-11e9-9ad4-fdf95614bd6e.png)
-<image>
+![Frontend Component](https://user-images.githubusercontent.com/37105158/59603566-b4490a00-9144-11e9-8296-d1810b34bcc7.png)
 
 **Frontend Algorithms**
 components
@@ -124,8 +123,7 @@ components
 - get_community_by_user_id(userid: number): Call backend api, and return the group corresponding to the user id.
 
 # FRONTEND RELATIONS
- ![a](https://user-images.githubusercontent.com/44845920/59018229-56810c00-8880-11e9-8d24-fbdab6eda668.png)
-<image>
+![Frontend Component Relationship](https://user-images.githubusercontent.com/37105158/59603595-c2972600-9144-11e9-983d-6feb7673cb21.png)
 
 
 # RESTFUL API
