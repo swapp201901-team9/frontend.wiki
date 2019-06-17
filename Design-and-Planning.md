@@ -61,7 +61,7 @@ omitted.
 
 Below is frontend components which contain attributes and the methods of each component.
 
-![Frontend_Component](https://user-images.githubusercontent.com/37105158/59603566-b4490a00-9144-11e9-8296-d1810b34bcc7.png)
+![Frontend_Component](https://user-images.githubusercontent.com/37105158/59639214-8809a980-9195-11e9-9d1c-5eef9ed20a68.png)
 
 **Frontend Algorithms**
 
@@ -168,7 +168,7 @@ Below is frontend components which contain attributes and the methods of each co
 - onClickSave: make image url of canvas and call backend saving design api
 
 # FRONTEND RELATIONS
-![Frontend_Component_Relationship](https://user-images.githubusercontent.com/37105158/59603595-c2972600-9144-11e9-983d-6feb7673cb21.png)
+![Frontend_Component_Relationship](https://user-images.githubusercontent.com/37105158/59639217-8b049a00-9195-11e9-8284-58d65ef58805.png)
 
 
 # RESTFUL API
