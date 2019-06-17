@@ -66,7 +66,7 @@ Below is frontend components which contain attributes and the methods of each co
 **Frontend Algorithms**
 
 1. MainPage
-- <NavBar>: contain links to other pages
+- \<NavBar>: contain links to other pages
 - <DesignPage>: contain design tools, canvases and my group list
 
 2. NavBar
