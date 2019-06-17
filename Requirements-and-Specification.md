@@ -79,13 +79,13 @@ Story 3 | Main Page
 
 Story 4 | Main Page 
 -----|-------
-=> Feature | Go to group <id> page 
+=> Feature | Go to group page 
 =>Shown |  Group user
-=> Scenario | Go to group <id> page
+=> Scenario | Go to group page
 => Acceptance Test|
 👍	|Given - I am on the main page
 👍	|When - choose my group 
-👍	|Then - I should go to the group <id> page 
+👍	|Then - I should go to the group page 
 
 Story 5 |Main Page 
 ---|------
@@ -93,26 +93,44 @@ Story 5 |Main Page
 =>Shown |  Group user, Unattached client, Unidentified user
 => Scenario | Design and simulate 과잠 
 => Acceptance Test|
-👍	|Given - I am on the main page with design simulator <Design /> 
-👍	|When - choose details on design details 
-👍	|Then - I should be in the main page with updated design simulator <Design />
+👍	|Given - I am on the main page with design simulator <DesignPage /> 
+👍	|When - choose color match, text, and logo in select style section
+👍	|Then - I should be in the main page with updated design simulator in sample view section
 
-Story 6 | Join Page 
+Story 6 |Main Page 
+---|------
+=> Feature | Show list of my group
+=>Shown | Unattached client, Group user
+=> Scenario | List of my groups are shown and click each group to go to group page
+=> Acceptance Test|
+👍	|Given - I am on the main page with my group section on the right side 
+👍	|When - choose a group 
+👍	|Then - I should got to the group page
+
+Story 7 |Main Page 
+---|------
+=> Feature | Log Out
+=>Shown | Unattached client, Group user
+=> Scenario | Log out 
+=> Acceptance Test|
+👍	|Given - I am on the main page and I am logged in  
+👍	|When - click log out button
+👍	|Then - I should be directed back to main page being logged out 
+
+Story 8 | Join Page 
 -----|----
 =>Feature | Join
 =>Scenario | Join
 => Acceptance Test| 
 👍	|	Given - I am on the Join page 
-👍	|	When - I type my username in the username box
-👍	|	And - I type my email in the email box
-👍	|	And - I type my name in the name box
+👍	|	When - I type my id in the id box
 👍	|	And - I type my password in the password box
-👍	|	And - I type my password in the pw check box
-👍	|	And - I click my join button
-👍	|	Then - I should be signed in 
+👍	|	And - I type my password again in the pw check box
+👍	|	And - I click submit button
+👍	|	Then - I should be sign
 👍	|	And - I should be back to the main page being Unattached user
 
-Story 7 | Log in Page
+Story 9 | Log in Page
 -----|----
 =>Feature | Log in 
 =>Scenario | Log in 
@@ -120,34 +138,61 @@ Story 7 | Log in Page
 👍	|	Given - I am on the Log in page 
 👍	|	When - I type my id in the id box
 👍	|	And - I type my password in the password box
-👍	|	And - I click my sign in button
-👍	|	Then - I should be signed in 
-👍	|	And - I should be in the main page being Group user or Unattached client based on user 			information
+👍	|	And - I click my login button
+👍	|	Then - I should be logged in 
+👍	|	And - I should be in the main page being Group user or Unattached client based on user information
 
-Story 8 | My page 
+Story 10 | My page 
 -----|----
-=>Feature | See list of my information
-=>Scenario | create/join group
+=>Feature | change password
+=>Scenario | change password
 => Acceptance Test|
-👍	|	Given - I am on My page and see a list of my information
-👍	|	When - I create/join group
-👍	|	And - I click submit button
-👍	|	Then - I am on My page with updated list of my information 
+👍	|	Given - I am on My page 
+👍	|	When - I click withdraw button
+👍	|	Then - I am redirected to main page logged out, withdrawn
 
-
-Story 9 -|group <id> page
+Story 11 | My page 
 -----|----
-=>Feature | See list of designs in group <id> 
-=>Scenario | Sort 
+=>Feature | withdraw
+=>Scenario | withdraw from the system
 => Acceptance Test|
-👍	|	Given - I am on the group <id> page with list of designs 
-👍	|	When - I choose sort type
-👍	|	Then  - I am on the group <id> page with updated order of list designs
+👍	|	Given - I am on My page and my id is already typed in text placeholder
+👍	|	When - I type my current password in current password box
+👍	|	And - I type my new password in new password box
+👍	|	And - I type my new password again in new password check box
+👍	|	Then - I am redirected to main page
+
+
+Story 12 -|Group Page
+-----|----
+=>Feature | Group Detail
+=>Scenario | Group detail shown on the left side of group page
+=> Acceptance Test|
+👍	|	Given - I am on the group page 
+👍	|	Then  - On the left side, detail of that group is shown
+
+Story 13 -|Group Page
+-----|----
+=>Feature | Design List
+=>Scenario | Design list of that group is shown in group page
+=> Acceptance Test|
+👍	|	Given - I am on the group page 
+👍	|	Then  - On the middle, design list of that group is shown
+
+Story 14 -|Group Page
+-----|----
+=>Feature | Post Design
+=>Scenario | I want to post new design to this group
+=> Acceptance Test|
+👍	|	Given - I am on the group page 
+👍	|	And - I click the post design button
+👍	|	Then  - On the middle, design list of that group is shown
+
 =>Scenario | Vote
 => Acceptance Test|
-👍	|	Given - I am on the group <id> page with list of designs 
+👍	|	Given - I am on the group page with list of designs 
 👍	|	When - I vote on certain design 
-👍	|	Then  - I am on the group <id> page with updated information about list of designs
+👍	|	Then  - I am on the group page with updated likes
 
 
 ## User Interface
