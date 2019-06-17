@@ -67,28 +67,28 @@ Below is frontend components which contain attributes and the methods of each co
 
 1. MainPage
 - \<NavBar>: contain links to other pages
-- <DesignPage>: contain design tools, canvases and my group list
+- \<DesignPage>: contain design tools, canvases and my group list
 
 2. NavBar
-- <Logout>: link for logout
-- <MyPage>: link to the profile page
-- <Group>: link to the group page
-- <Login>: link to the login page
-- <Join>: link to the join page
+- \<Logout>: link for logout
+- \<MyPage>: link to the profile page
+- \<Group>: link to the group page
+- \<Login>: link to the login page
+- \<Join>: link to the join page
 
 3. LoginPage
-- <SignIn>: contain sign-in form
-- <SignUp>: link to the join page
+- \<SignIn>: contain sign-in form
+- \<SignUp>: link to the join page
 
 4. SignIn
 - onSubmit: submit username and password => if username and password are correct, call backend signin api and redirect to the main page(logged in state)
 
 5. SignUpPage
-- onClickSubmit: submit username, password and password check => if username is not exist already and password and password check is same, call backend signup api and redirect to the main page(logged in state)
+- onClickSubmit: submit username, password and password check => if username does not exist already and password and password check is same, call backend signup api and redirect to the main page(logged in state)
 
 6. ProfilePage
-- <ChangePWPage>: contain changing password form
-- <EscapePage>: contain withdraw form
+- \<ChangePWPage>: contain changing password form
+- \<EscapePage>: contain withdraw form
 
 7. ChangePWPage
 - onChangeSubmit: submit current password, new password and new password check => if the current password is correct and the new password and the new password check is same, call backend changing password api and redirect to the main page with changed password(logged in state)
@@ -97,15 +97,15 @@ Below is frontend components which contain attributes and the methods of each co
 - onChangeSubmit: call backend withdraw api and redirect to the main page(logged-out state)
 
 9. GroupPage
-- <CreateGroup>: contain creating new group form
-- <SearchingGroup>: contain searching group form
-- <MyGroupList>: contain my group list
+- \<CreateGroup>: contain creating new group form
+- \<SearchingGroup>: contain searching group form
+- \<MyGroupList>: contain my group list
 
 10. CreateGroup
-- onSubmit: submit grouptype and groupname => if groupname is not exist already, call backend creating group api and redirect to the new group detail page
+- onSubmit: submit grouptype and groupname => if groupname does not exist already, call backend creating group api and redirect to the new group detail page
 
 11. SearchingGroup
-- <GroupList>: contain filtered group list by a searchword
+- \<GroupList>: contain filtered group list by a searchword
 - onSubmit: filter groups with a searchword and call backend searching api
 
 12. GroupList
@@ -114,7 +114,7 @@ Below is frontend components which contain attributes and the methods of each co
 - onClickJoinGroup: call backend joining group api and redirect to the group detail page
 
 13. MyGroupList
-- <MyGroup>: contain my group data form
+- \<MyGroup>: contain my group data form
 - withdrawGroupCheck: after checking whether the user really wants to withdraw, call backend withdrawing group api and redirect to the group page
 
 14. MyGroup
@@ -123,12 +123,49 @@ Below is frontend components which contain attributes and the methods of each co
 - onClickJoinGroup: call backend joining group api and redirect to the group detail page
 
 15. GroupAdminPage
-- <ChangeGroupInfo>: contain changing group information form
-- <GroupDesignList>: contain list of designs which are belonging to the group
-- <GroupUserList>: contain list of users which are belonging to the group  
-- deleteDesignCheck: after checking whether the admin really wants to delete the design, call backend deleting design api
-- deleteUserCheck: after checking whether the admin really wants to delete the user, call backend deleting user api
+- \<ChangeGroupInfo>: contain changing group information form
+- \<GroupDesignList>: contain list of designs which are belonging to the group
+- \<GroupUserList>: contain list of users which are belonging to the group  
+- deleteGroupCheck: after checking whether the user really wants to delete the group, call backend deleting group api and redirect to the group page
 
+16. ChangeGroupInfo
+- onSubmit: submit new grouptype and new groupname => if the new groupname doesn't exist already, call backend changing group information api
+
+17. GroupDesignList
+- deleteDesignCheck: after checking whether the administrator really wants to delete the design, call backend deleting design api
+
+18. GroupUserList
+- deleteUserCheck: after checking whether the administrator really wants to delete the user, call backend deleting user api
+- giveAdminCheck: after checking whether the administrator really wants to give an admin authority to the user, call backend giving admin authority api
+
+19. GroupDetailPage
+- <DesignForm>: contains design images and comment form
+- deleteDesignCheck: after checking whether the user really wants to delete the design, call backend deleting design api
+
+20. DesignForm
+- <CommentForm>: contain adding comment form
+- <CommentList>: contain comment list
+- onClickEdit: call backend editing design api and redirect to the main page with the design
+- onClickPost: call backend posting design api and redirect to the group detail page
+- onClickLike: call backend liking design api
+- onClickUnlike: call backend unliking design api
+- onClickDelete: call backend deleting design api
+
+21. CommentForm
+- onSubmit: submit name and message => call backend adding comment api
+
+22. CommentList
+- <Comment>: contain comment content and buttons
+
+23. Comment
+- deleteCommentCheck: after checking whether the user really wants to delete the comment, call backend deleting comment api
+- onClickEditComment: change to the edit mode
+- onClickCompleteEditComment: change to the read mode and call backend editing comment api
+- editModeRender: render comment in edit mode
+- readModeRender: render comment in read mode
+
+24. DesignPage
+- onClickSave: make image url of canvas and call backend saving design api
 
 # FRONTEND RELATIONS
 ![Frontend_Component_Relationship](https://user-images.githubusercontent.com/37105158/59603595-c2972600-9144-11e9-983d-6feb7673cb21.png)
