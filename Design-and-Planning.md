@@ -139,12 +139,12 @@ Below is frontend components which contain attributes and the methods of each co
 - giveAdminCheck: after checking whether the administrator really wants to give an admin authority to the user, call backend giving admin authority api
 
 19. GroupDetailPage
-- <DesignForm>: contains design images and comment form
+- \<DesignForm>: contains design images and comment form
 - deleteDesignCheck: after checking whether the user really wants to delete the design, call backend deleting design api
 
 20. DesignForm
-- <CommentForm>: contain adding comment form
-- <CommentList>: contain comment list
+- \<CommentForm>: contain adding comment form
+- \<CommentList>: contain comment list
 - onClickEdit: call backend editing design api and redirect to the main page with the design
 - onClickPost: call backend posting design api and redirect to the group detail page
 - onClickLike: call backend liking design api
@@ -155,7 +155,7 @@ Below is frontend components which contain attributes and the methods of each co
 - onSubmit: submit name and message => call backend adding comment api
 
 22. CommentList
-- <Comment>: contain comment content and buttons
+- \<Comment>: contain comment content and buttons
 
 23. Comment
 - deleteCommentCheck: after checking whether the user really wants to delete the comment, call backend deleting comment api
