@@ -8,7 +8,7 @@ Rectangle stands for entity set, oval stands for relationship set, and numbers n
 
 This is a relation schema diagram based on E-R diagram. This is also the structure of Django models the service is going to use. It also contains the core methods of each model.
 
-![Model Relationship](https://user-images.githubusercontent.com/37105158/59603555-aeebbf80-9144-11e9-845b-176a27adcc8a.png)
+![Model_Relationship](https://user-images.githubusercontent.com/37105158/59603555-aeebbf80-9144-11e9-845b-176a27adcc8a.png)
 
 Rectangle stands for relation schema. Schema attributes and methods for Django models are listed inside the rectangle. Arrow represents foreign key constraints.
 
@@ -60,7 +60,7 @@ omitted.
 **Frontend Components**
 Below is frontend components, subcomponent, and services. It contains attributes and the methods of each component.
 
-![Frontend Component](https://user-images.githubusercontent.com/37105158/59603566-b4490a00-9144-11e9-8296-d1810b34bcc7.png)
+![Frontend_Component](https://user-images.githubusercontent.com/37105158/59603566-b4490a00-9144-11e9-8296-d1810b34bcc7.png)
 
 **Frontend Algorithms**
 components
@@ -123,7 +123,7 @@ components
 - get_community_by_user_id(userid: number): Call backend api, and return the group corresponding to the user id.
 
 # FRONTEND RELATIONS
-![Frontend Component Relationship](https://user-images.githubusercontent.com/37105158/59603595-c2972600-9144-11e9-983d-6feb7673cb21.png)
+![Frontend_Component_Relationship](https://user-images.githubusercontent.com/37105158/59603595-c2972600-9144-11e9-983d-6feb7673cb21.png)
 
 
 # RESTFUL API
