@@ -199,5 +199,4 @@ Below is frontend components which contain attributes and the methods of each co
 
 # RESTFUL API
 
-![a](https://user-images.githubusercontent.com/44845920/59018233-58e36600-8880-11e9-8f65-fd50fd443028.png)
-<image>
+![API](https://user-images.githubusercontent.com/48277237/59666614-262a5d80-91f0-11e9-9677-7fe3fdecfd68.png)
