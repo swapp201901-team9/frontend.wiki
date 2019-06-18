@@ -20,12 +20,12 @@ Rectangle stands for relation schema. Schema attributes and methods for Django m
 
 1. MAIN (`/`)
 - Navigation bar: our logo, buttons
- - log in, join buttons when users are not logged in
- - log out, my page, group buttons after logged in
+  - log in, join buttons when users are not logged in
+  - log out, my page, group buttons after logged in
 - Select style: select various design option of ‘과잠’
- - Pick colors for ‘과잠’ elements
- - Insert texts to ‘과잠’ design
- - Insert logos to ‘과잠’ design
+  - Pick colors for ‘과잠’ elements
+  - Insert texts to ‘과잠’ design
+  - Insert logos to ‘과잠’ design
 
 - My group
 * deactivated when users are not logged in
