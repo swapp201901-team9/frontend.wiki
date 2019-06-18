@@ -76,7 +76,8 @@ Rectangle stands for relation schema. Schema attributes and methods for Django m
   - User can delete a design or a comment if he/she is the owner of it or is an admin of the group
 
 # CONTROLLER
-
+![a](https://user-images.githubusercontent.com/48277237/59665093-355bdc00-91ed-11e9-8787-8a95ef92564c.png)
+<image>
 
 # DESIGN DETAILS
 
