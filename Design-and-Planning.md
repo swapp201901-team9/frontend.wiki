@@ -26,12 +26,11 @@ Rectangle stands for relation schema. Schema attributes and methods for Django m
   - Pick colors for ‘과잠’ elements
   - Insert texts to ‘과잠’ design
   - Insert logos to ‘과잠’ design
-
 - My group
-* deactivated when users are not logged in
-* If users are logged in, they will see the group list that they joined
-* Next to each group there is a ‘탈퇴’ button to drop from that group
-* If user is admin of a group there will be a ‘관리’ button alongside with the ‘탈퇴’ button and will be redirected to GROUP ADMIN page.
+  - deactivated when users are not logged in
+  - If users are logged in, they will see the group list that they joined
+  - Next to each group there is a ‘탈퇴’ button to drop from that group
+  - If user is admin of a group there will be a ‘관리’ button alongside with the ‘탈퇴’ button and will be redirected to GROUP ADMIN page.
 
 2. LOGIN(`/log_in`)
 - ‘JOIN’ button in case user is not registered yet
@@ -68,13 +67,13 @@ Rectangle stands for relation schema. Schema attributes and methods for Django m
 - Show list of 과잠 which group members designed.
 - Sort photos by most liked and see how many users liked each of them
 - ‘좋아요’ button
-* User can like a design
-* Users cannot like a design more than once and like button will be changed to a ‘좋아요 취소’ button once pressed
+  - User can like a design
+  - Users cannot like a design more than once and like button will be changed to a ‘좋아요 취소’ button once pressed
 - Comment
-* User can post a comment to each design
-* Each comment will be liked just like designs and will be sorted by most liked also
+  - User can post a comment to each design
+  - Each comment will be liked just like designs and will be sorted by most liked also
 - Delete
-* User can delete a design or a comment if he/she is the owner of it or is an admin of the group
+  - User can delete a design or a comment if he/she is the owner of it or is an admin of the group
 
 # CONTROLLER
 
