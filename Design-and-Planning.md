@@ -19,38 +19,64 @@ Rectangle stands for relation schema. Schema attributes and methods for Django m
 <image>
 
 1. MAIN (`/`)
-- Navigation bar: our logo, log in button, join button
+- Navigation bar: our logo, buttons
+* log in, join buttons when users are not logged in
+* log out, my page, group buttons after logged in
 - Select style: select various design option of ‘과잠’
-- My group: deactivated when user did not login yet.
-- If user signed in, ‘MY GROUP’ will be activated and shows groups list that user registered.
+* Pick colors for ‘과잠’ elements
+* Insert texts to ‘과잠’ design
+* Insert logos to ‘과잠’ design
 
-2. LOGIN(`/login`)
-- Sign in
-- Get USERNAME (or E-MAIL) and PASSWORD as user inputs.
-- Join button: user can join this website as long as user is not member.
+- My group
+* deactivated when users are not logged in
+* If users are logged in, they will see the group list that they joined
+* Next to each group there is a ‘탈퇴’ button to drop from that group
+* If user is admin of a group there will be a ‘관리’ button alongside with the ‘탈퇴’ button and will be redirected to GROUP ADMIN page.
 
-3. JOIN(`/join`)
+2. LOGIN(`/log_in`)
+- ‘JOIN’ button in case user is not registered yet
+- Get USERNAME and PASSWORD as user inputs and a ‘LOGIN’ button
+
+3. JOIN(`/sign_up`)
 - Sign up a new user
 - Get USERNAME, E-MAIL, PASSWORD, PASSWORD CHECK as user inputs
-- Simplified user input.
 
-4. MYPAGE(`/mypage`)
-- User can modify his/her information
-- Register group that user belonged: If user register at first in the group, that user can be owner of the group. Other users can join the group.
+4. MYPAGE(`/profile`)
+- Users can see their username
+- Users can their change passwords by clicking on the ‘CHANGE PASSWORD’ button
+- User can withdraw from website
 
-5. GROUP DETAIL(`/groupdetail/:groupid`)
+5. GROUP(`/groups`)
+- Users can create new groups
+- Users can search for existing groups and join them
+
+6. GROUP ADMIN(`/admin/:groupid`)
+- Admin can change group info (type and name)
+- Admin can delete group
+- Admin can delete members from groups
+- Admin can give admin privilege to normal users
+- Admin can also delete designs from this page
+
+7. GROUP DETAIL – ‘User Group’ (`/group/:groupid`)
+- Show list of 과잠 which user designed (and saved)
+- Sort photos by most recent order
+- User can delete a saved design
+- User can edit a saved design
+- User can post designs to a group he/she is registered to
+
+8. GROUP DETAIL – ‘동아리’/’학과’ (`/group/:groupid`)
 - Show list of 과잠 which group members designed.
-- Sort photos by newly added and most liked.
-- Like button: user cannot press the same like button more than once.
-
+- Sort photos by most liked and see how many users liked each of them
+- ‘좋아요’ button
+* User can like a design
+* Users cannot like a design more than once and like button will be changed to a ‘좋아요 취소’ button once pressed
+- Comment
+* User can post a comment to each design
+* Each comment will be liked just like designs and will be sorted by most liked also
+- Delete
+* User can delete a design or a comment if he/she is the owner of it or is an admin of the group
 
 # CONTROLLER
-
-![a](https://user-images.githubusercontent.com/44845920/59018223-5123c180-8880-11e9-9df1-d87f51a9c80e.png)
-<image>
-
-The left-headed arrow represents the control logic of a GET method. It fetches the queried information from models to views. The right-headed arrow represents a POST/PUT method and updates or creates the corresponding model according to the incoming data. Besides the models we defined we made use of sessions. To simplify, the control logic related to sessions was mostly
-omitted.
 
 
 # DESIGN DETAILS
